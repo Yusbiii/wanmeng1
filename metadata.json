@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home IoT Dashboard",
+  "description": "Sistem Web Monitoring dan Kontrol IoT terintegrasi dengan Telegram Bot untuk ESP8266/ESP32, Relay 4-Channel, dan Sensor DHT11/DHT22.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
